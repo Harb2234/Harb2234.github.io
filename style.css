@@ -1,9 +1,29 @@
 body {
     background-color: #d7c6a5;
+    margin: 50px;
 }
 h1 {
     color: #a95d47;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2 {
+    color: #a95d47;
+    font-family: 'Times New Roman', Times, serif;
+}
+h3 {
+     color: #a95d47;
+    font-family: 'Times New Roman', Times, serif;
 }
 p {
     color: #6a5f62;
+    font-family: 'Times New Roman', Times, serif;
+}
+div {    
+    width: 300px;
+    height: 150px;
+    background-color: #cda835;
+    border: 2px solid #3a5f75;
+    padding: 20px;
+    margin: 30px auto;
+    font-family: 'Times New Roman', Times, serif;
 }
