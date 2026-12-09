@@ -17,7 +17,6 @@ The website will consist of two pages, index.html and about.html, linked togethe
 **Page 2: About (about.html)**
 
 - **About Me:** A short section about who I am and why I sew.
-- **Contact:** A short closing message and an email link so visitors can reach me.
 - **Navigation:** A link back to the Home page.
 
 Both pages will be built with HTML and styled with one shared CSS file (style.css). The design will use a soft color palette inspired by fabric, simple fonts, and dashed borders around each project to give it a "stitched" look.
@@ -40,7 +39,6 @@ The final GitHub repository will contain all seven required files:
 - Clear sections with headings, paragraphs, images, and lists on each page
 - Working links that let visitors move between the two pages
 - A consistent color scheme and font throughout both pages
-- A working email link for visitors to get in touch
 - Clean, organized code with comments
 - A complete repository containing all seven required deliverables
 
@@ -67,7 +65,6 @@ The project will be considered complete when I can verify each of the following:
 - The navigation links work in both directions between the two pages.
 - index.html shows three to five projects, each with a photo, a name, and a short description, and all images load.
 - about.html includes a short bio and a closing message.
-- The email link opens a new message addressed to my email.
 - Both pages use style.css and share the same color palette, fonts, and dashed "stitched" borders.
 - Both pages use headings, paragraphs, images, and at least one list.
 - The HTML and CSS are organized and include helpful comments.
